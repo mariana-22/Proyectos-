@@ -1,0 +1,11 @@
+fecha,producto,categoria,unidades,precio_unitario,vendedor
+2025-01-05,Camiseta,Textil,3,15.99,Ana
+2025-01-10,Pantalón,Textil,2,29.50,Carlos
+2025-01-12,Zapatos,Calzado,1,59.99,Ana
+2025-02-02,Chaqueta,Textil,4,49.90,Bea
+2025-02-14,Calcetines,Textil,10,3.50,Carlos
+2025-03-01,Zapatos,Calzado,2,59.99,Carlos
+2025-03-08,Camiseta,Textil,5,15.99,Diego
+2025-03-21,Gorra,Accesorios,7,9.99,Ana
+2025-04-05,Chaqueta,Textil,1,49.90,Bea
+2025-04-18,Maleta,Accesorios,2,89.00,Diego
